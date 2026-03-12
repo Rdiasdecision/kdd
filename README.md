@@ -66,3 +66,4 @@ jupyter notebook
 ---
 
 > ⚠️ **Nota:** Os algoritmos quânticos rodam em simuladores locais (não requerem hardware quântico real). A execução pode ser lenta para datasets grandes — os notebooks usam subconjuntos otimizados.
+# kdd
